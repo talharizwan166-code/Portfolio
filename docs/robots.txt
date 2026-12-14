@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://talharizwan166-code.github.io/My_portolio_web/sitemap.xml
