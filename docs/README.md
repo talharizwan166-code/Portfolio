@@ -5,7 +5,7 @@ A responsive, single-page portfolio for Talha Rizwan, an AI/ML undergraduate at 
 ## Features
 
 - About, experience and education, certifications, learning, services, projects, skills, resources, testimonial, and contact sections.
-- Ten project cards with custom inline SVG illustrations and links to their repositories.
+- Eleven project cards with cover images or custom inline SVG illustrations, linking to the live site or repository.
 - Dark obsidian theme with gold accents, responsive layouts, and scroll reveal effects.
 - Mobile navigation that closes with Escape, an outside click, or a selected link.
 - Reduced-motion support and copy buttons for resource snippets.
